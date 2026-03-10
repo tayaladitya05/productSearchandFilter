@@ -1,0 +1,204 @@
+#root {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2.25rem 1.25rem;
+  text-align: left;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.appHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.85rem;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: 1fr 220px auto;
+  gap: 0.85rem;
+  align-items: end;
+  padding: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+.control {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.controlLabel {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.controlInput,
+.controlSelect {
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.02);
+  padding: 0.7rem 0.8rem;
+  outline: none;
+}
+.controlSelect>option{
+  color: black;
+}
+.controlInput:focus,
+.controlSelect:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px var(--ring);
+  
+}
+
+.controlButton {
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: linear-gradient(180deg, rgba(124, 131, 255, 0.16), rgba(124, 131, 255, 0.08));
+  padding: 0.7rem 0.95rem;
+  cursor: pointer;
+  outline: none;
+}
+
+.controlButton:hover {
+  border-color: rgba(124, 131, 255, 0.55);
+  background: linear-gradient(180deg, rgba(124, 131, 255, 0.22), rgba(124, 131, 255, 0.10));
+}
+
+.controlButton:focus {
+  box-shadow: 0 0 0 4px var(--ring);
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 1.1rem;
+  align-items: start;
+}
+
+.productGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.75rem;
+}
+
+.productCard {
+  text-align: left;
+  cursor: pointer;
+  display: block;
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 0.95rem 1rem;
+  background: var(--panel);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+  transition: transform 120ms ease, border-color 120ms ease, background 120ms ease;
+}
+
+.productCard:hover {
+  transform: translateY(-1px);
+  background: var(--panel-2);
+}
+
+.productCard.isSelected {
+  border-color: rgba(124, 131, 255, 0.95);
+  box-shadow: 0 0 0 4px var(--ring), 0 10px 22px rgba(0, 0, 0, 0.18);
+}
+
+.productName {
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+}
+
+.productMeta {
+  margin-top: 0.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  align-items: center;
+  color: var(--muted);
+}
+
+.dot {
+  opacity: 0.6;
+}
+
+.emptyState {
+  padding: 1rem;
+  color: var(--muted);
+  border: 1px dashed var(--border);
+  border-radius: 16px;
+  background: var(--panel);
+}
+
+.details {
+  position: sticky;
+  top: 1rem;
+}
+
+.detailsCard,
+.detailsPlaceholder {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1rem;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.detailsPlaceholder {
+  color: var(--muted);
+}
+
+.detailsTitle {
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.detailsRow {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 0.75rem;
+  padding: 0.35rem 0;
+}
+
+.detailsKey {
+  color: var(--muted-2);
+}
+
+.detailsValue {
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .controls {
+    grid-template-columns: 1fr;
+  }
+
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .details {
+    position: static;
+  }
+}

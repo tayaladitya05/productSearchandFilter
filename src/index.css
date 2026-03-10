@@ -1,0 +1,78 @@
+:root {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto,
+    Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji';
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* Design tokens */
+  --bg: #0b1220;
+  --panel: rgba(255, 255, 255, 0.045);
+  --panel-2: rgba(255, 255, 255, 0.07);
+  --border: rgba(255, 255, 255, 0.12);
+  --text: rgba(255, 255, 255, 0.92);
+  --muted: rgba(255, 255, 255, 0.72);
+  --muted-2: rgba(255, 255, 255, 0.58);
+  --primary: #7c83ff;
+  --primary-2: #a6abff;
+  --ring: rgba(124, 131, 255, 0.45);
+  --shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+
+  color: var(--text);
+  background-color: var(--bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  font-weight: 600;
+  color: var(--primary-2);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--primary);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 15% 10%, rgba(124, 131, 255, 0.18), transparent 60%),
+    radial-gradient(900px 500px at 90% 0%, rgba(255, 255, 255, 0.06), transparent 60%),
+    var(--bg);
+}
+
+input,
+select,
+button {
+  font: inherit;
+  color: inherit;
+}
+
+::selection {
+  background: rgba(124, 131, 255, 0.35);
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f6f7fb;
+    --panel: rgba(2, 6, 23, 0.035);
+    --panel-2: rgba(2, 6, 23, 0.055);
+    --border: rgba(2, 6, 23, 0.12);
+    --text: rgba(15, 23, 42, 0.92);
+    --muted: rgba(15, 23, 42, 0.72);
+    --muted-2: rgba(15, 23, 42, 0.58);
+    --primary: #4f46e5;
+    --primary-2: #4338ca;
+    --ring: rgba(79, 70, 229, 0.28);
+    --shadow: 0 16px 40px rgba(2, 6, 23, 0.12);
+  }
+}
